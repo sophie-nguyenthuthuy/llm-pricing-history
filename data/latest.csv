@@ -2617,6 +2617,7 @@ litellm,fireworks_ai,fireworks_ai/accounts/fireworks/routers/glm-5p3-fast,2.1,6.
 litellm,fireworks_ai,fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-flex,0.075,0.25,0.015,1048576
 litellm,fireworks_ai,fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-flex-spot,0.0375,0.125,0.0075,1048576
 litellm,fireworks_ai,fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-spot,0.075,0.25,0.015,1048576
+litellm,fireworks_ai,fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-ultrafast,0.15,0.5,0.03,1048576
 litellm,fireworks_ai,fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-us,0.225,0.75,0.045,1048576
 litellm,fireworks_ai,fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-us-spot,0.1125,0.375,0.0225,1048576
 litellm,fireworks_ai,fireworks_ai/accounts/fireworks/routers/glm-5p3-flex,0.7,2.2,0.13,1048576
@@ -4634,10 +4635,10 @@ openrouter,deepseek,deepseek/deepseek-v4-flash-vision-exp,0.2156,0.6468,0.00686,
 openrouter,deepseek,deepseek/deepseek-v4-pro,0.881228,1.5082,0.2,1048576
 openrouter,deepseek,deepseek/deepseek-v4-pro-0813,0.66,1.98,0.022,1048576
 openrouter,deepseek,deepseek/deepseek-v4.1-flash,0.05,0.48,0.018,1048576
-openrouter,deepseek,deepseek/deepseek-v4.1-flash-1017,0.1,0.4,0.002,1048576
+openrouter,deepseek,deepseek/deepseek-v4.1-flash-1017,0.098,0.294,0.00294,1048576
 openrouter,deepseek,deepseek/deepseek-v4.1-flash-1017:batch,0.035,0.149,0.0029,1048576
 openrouter,deepseek,deepseek/deepseek-v4.1-flash-1017:tee,0.3,1.2,0.006,1048576
-openrouter,deepseek,deepseek/deepseek-v4.1-flash-1214,0.15,0.6,0.003,1048576
+openrouter,deepseek,deepseek/deepseek-v4.1-flash-1214,0.034,0.6,0.0165,1048576
 openrouter,deepseek,deepseek/deepseek-v4.1-flash-1214:batch,0.05,0.15,0,1048576
 openrouter,deepseek,deepseek/deepseek-v4.1-flash-1214:tee,0.55,1.4,0.077,1048576
 openrouter,deepseek,deepseek/deepseek-v4.1-flash:batch,0.05,0.15,0.004,1048576
@@ -4687,7 +4688,7 @@ openrouter,google,google/gemini-omni-1.1-flash,1.5,9,,131072
 openrouter,google,google/gemini-omni-1.2-flash,1.5,9,,131072
 openrouter,google,google/gemma-2-27b-it,0.65,0.65,,8192
 openrouter,google,google/gemma-3-12b-it,0.05,0.15,,131072
-openrouter,google,google/gemma-3-27b-it,0.08,0.16,,131072
+openrouter,google,google/gemma-3-27b-it,0.08,0.45,0.04,131072
 openrouter,google,google/gemma-3-4b-it,0.05,0.1,,131072
 openrouter,google,google/gemma-4-26b-a4b-it,0.05625,0.16875,0.028125,262144
 openrouter,google,google/gemma-4-26b-a4b-it:free,0,0,,262144
@@ -4757,7 +4758,7 @@ openrouter,mistralai,mistralai/mistral-small-3.1-24b-instruct,0.351,0.555,,12800
 openrouter,mistralai,mistralai/mistral-small-3.2-24b-instruct,0.075,0.2,,131072
 openrouter,mistralai,mistralai/pixtral-large-2502,2,6,,128000
 openrouter,mistralai,mistralai/voxtral-small-24b-2507,0.1,0.3,0.01,32768
-openrouter,moonshotai,moonshotai/kimi-k2.5,0.5,2.5,0.15,262144
+openrouter,moonshotai,moonshotai/kimi-k2.5,0.6,3,,262144
 openrouter,moonshotai,moonshotai/kimi-k2.6,0.65,3.41,0.15,262144
 openrouter,moonshotai,moonshotai/kimi-k2.7-code,0.63,3.5,0.15,262144
 openrouter,moonshotai,moonshotai/kimi-k3,0.192,15.9,0.182,1048576
@@ -5016,7 +5017,7 @@ openrouter,~anthropic,~anthropic/claude-fable-latest,8,40,0.2,1000000
 openrouter,~anthropic,~anthropic/claude-haiku-latest,0.1,0.5,0.01,1000000
 openrouter,~anthropic,~anthropic/claude-opus-latest,4,20,0.2,1000000
 openrouter,~anthropic,~anthropic/claude-sonnet-latest,2,10,0.1,1000000
-openrouter,~deepseek,~deepseek/deepseek-flash-latest,0.15,0.6,0.003,1048576
+openrouter,~deepseek,~deepseek/deepseek-flash-latest,0.034,0.6,0.0165,1048576
 openrouter,~deepseek,~deepseek/deepseek-flash-latest:tee,0.55,1.4,0.077,1048576
 openrouter,~deepseek,~deepseek/deepseek-pro-latest,0.66,1.98,0.022,1048576
 openrouter,~deepseek,~deepseek/deepseek-v4-flash-latest,0.06,0.18,0.015,1048576
