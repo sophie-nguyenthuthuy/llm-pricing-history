@@ -145,9 +145,11 @@ litellm,anthropic_google_cloud,anthropic_google_cloud/claude-opus-4-7,5,25,0.5,1
 litellm,anthropic_google_cloud,anthropic_google_cloud/claude-opus-4-8,5,25,0.5,1000000
 litellm,anthropic_google_cloud,anthropic_google_cloud/claude-opus-5,5,25,0.5,1000000
 litellm,anthropic_google_cloud,anthropic_google_cloud/claude-opus-5-5,4,20,0.2,1000000
+litellm,anthropic_google_cloud,anthropic_google_cloud/claude-opus-5-6,4,20,0.2,1000000
 litellm,anthropic_google_cloud,anthropic_google_cloud/claude-sonnet-4-6,3,15,0.3,1000000
 litellm,anthropic_google_cloud,anthropic_google_cloud/claude-sonnet-5,2,10,0.2,1000000
 litellm,anthropic_google_cloud,anthropic_google_cloud/claude-sonnet-5-5,2,10,0.1,1000000
+litellm,anthropic_google_cloud,anthropic_google_cloud/claude-sonnet-5-6,2,10,0.1,1000000
 litellm,anyscale,anyscale/HuggingFaceH4/zephyr-7b-beta,0.15,0.15,,16384
 litellm,anyscale,anyscale/codellama/CodeLlama-34b-Instruct-hf,1,1,,4096
 litellm,anyscale,anyscale/codellama/CodeLlama-70b-Instruct-hf,1,1,,4096
@@ -2067,7 +2069,7 @@ litellm,databricks,databricks/databricks-grok-4-6,1.99998,6.00001,0.50002,500000
 litellm,databricks,databricks/databricks-grok-4-7,1.99998,6.00001,0.50002,500000
 litellm,databricks,databricks/databricks-inkling,1.00002,4.04999,0.17003,1000000
 litellm,databricks,databricks/databricks-kimi-k2-7,0.94997,4.00001,0.18998,262144
-litellm,databricks,databricks/databricks-kimi-k3,2.99999,15.00002,0.30002,1000000
+litellm,databricks,databricks/databricks-kimi-k3,2.99999,15.00002,0.30002,1048576
 litellm,databricks,databricks/databricks-kimi-k3-1-pro,1.99997,9.99999,0.19999,1048576
 litellm,databricks,databricks/databricks-kimi-k3-1-pro-fast,3.99994,19.99998,0.39998,1048576
 litellm,databricks,databricks/databricks-llama-4-maverick,0.50001,1.50003,0.50001,128000
@@ -2077,15 +2079,15 @@ litellm,databricks,databricks/databricks-qwen3-next-80b-a3b-instruct,0.15001,1.2
 litellm,databricks,databricks/databricks-qwen35-122b-a10b,0.22001,2.20003,0.22001,262144
 litellm,databricks,databricks/system.ai.amazon-ergo-1-0,0,0,0,868928
 litellm,databricks,databricks/system.ai.claude-fable-5-2,8.00002,40.00003,0.19999,1000000
-litellm,databricks,databricks/system.ai.claude-opus-5-6,4,20,0.2,1000000
-litellm,databricks,databricks/system.ai.claude-sonnet-5-6,2,10,0.1,1000000
+litellm,databricks,databricks/system.ai.claude-opus-5-6,4.00001,19.99998,0.19999,1000000
+litellm,databricks,databricks/system.ai.claude-sonnet-5-6,1.99997,9.99999,0.10003,1000000
 litellm,databricks,databricks/system.ai.gemini-4-carbon,5.00003,25.00001,0.24997,1048576
 litellm,databricks,databricks/system.ai.gemini-4-hydrogen,1.87502,9.37503,0.09373,1048576
 litellm,databricks,databricks/system.ai.gemini-4-neon,3.74997,18.74999,0.18753,1048576
-litellm,databricks,databricks/system.ai.gemini-helium,1.5,7.5,0.075,1048576
+litellm,databricks,databricks/system.ai.gemini-helium,1.50002,7.50002,0.07498,1048576
 litellm,databricks,databricks/system.ai.gpt-6-2-astra,8.00002,40.00003,0.39998,922000
 litellm,databricks,databricks/system.ai.gpt-6-3-astra,8.00002,40.00003,0.39998,922000
-litellm,databricks,databricks/system.ai.kimi-k3,2.99999,15.00002,0.30002,1000000
+litellm,databricks,databricks/system.ai.kimi-k3,2.99999,15.00002,0.30002,1048576
 litellm,deepinfra,deepinfra/ByteDance/Seed-1.8,0.25,2,0.05,256000
 litellm,deepinfra,deepinfra/ByteDance/Seed-2.0-code,0.5,3,0.1,256000
 litellm,deepinfra,deepinfra/ByteDance/Seed-2.0-mini,0.1,0.4,0.02,256000
@@ -2599,7 +2601,7 @@ litellm,fireworks_ai,fireworks_ai/accounts/fireworks/models/qwen3-vl-32b-instruc
 litellm,fireworks_ai,fireworks_ai/accounts/fireworks/models/qwen3-vl-8b-instruct,0.2,0.2,,262144
 litellm,fireworks_ai,fireworks_ai/accounts/fireworks/models/qwen3p7-plus,0.4,1.6,0.08,262144
 litellm,fireworks_ai,fireworks_ai/accounts/fireworks/models/qwen3p8-max,2,6,0.25,262144
-litellm,fireworks_ai,fireworks_ai/accounts/fireworks/models/qwen4-max,1.5,4.5,0.075,262144
+litellm,fireworks_ai,fireworks_ai/accounts/fireworks/models/qwen4-max,1.5,4.5,0.075,1048576
 litellm,fireworks_ai,fireworks_ai/accounts/fireworks/models/qwq-32b,0.9,0.9,,131072
 litellm,fireworks_ai,fireworks_ai/accounts/fireworks/models/rolm-ocr,0.2,0.2,,128000
 litellm,fireworks_ai,fireworks_ai/accounts/fireworks/models/snorkel-mistral-7b-pairrm-dpo,0.2,0.2,,32768
@@ -2625,8 +2627,8 @@ litellm,fireworks_ai,fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash
 litellm,fireworks_ai,fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1017-ultrafast,1.2,4.8,0.024,1048576
 litellm,fireworks_ai,fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1017-us,0.45,1.8,0.009,1048576
 litellm,fireworks_ai,fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1017-us-spot,0.225,0.9,0.0045,1048576
-litellm,fireworks_ai,fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex,0.075,0.3,0.0015,1048576
-litellm,fireworks_ai,fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex-spot,0.0375,0.15,0.00075,1048576
+litellm,fireworks_ai,fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex,0.075,0.6,0,1048576
+litellm,fireworks_ai,fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex-spot,0.0375,0.3,0,1048576
 litellm,fireworks_ai,fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-spot,0.075,0.3,0.0015,1048576
 litellm,fireworks_ai,fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-ultrafast,0.375,1.5,0.0075,1048576
 litellm,fireworks_ai,fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-us,0.1875,0.75,0.00375,1048576
@@ -2673,7 +2675,7 @@ litellm,fireworks_ai,fireworks_ai/accounts/fireworks/routers/muse-spark-open-spo
 litellm,fireworks_ai,fireworks_ai/accounts/fireworks/routers/nemotron-3-ultra-nvfp4-spot,0.3,1.2,0.06,262144
 litellm,fireworks_ai,fireworks_ai/accounts/fireworks/routers/nemotron-lightning-3p5-30b-a3b-spot,0.025,0.1,0.005,262144
 litellm,fireworks_ai,fireworks_ai/accounts/fireworks/routers/qwen-max-latest,2,6,0.25,262144
-litellm,fireworks_ai,fireworks_ai/accounts/fireworks/routers/qwen4-max-spot,0.75,2.25,0.0375,262144
+litellm,fireworks_ai,fireworks_ai/accounts/fireworks/routers/qwen4-max-spot,0.75,2.25,0.0375,1048576
 litellm,fireworks_ai,fireworks_ai/accounts/fireworks/routers/spot-deepseek-v4-flash,0.07,0.14,0.014,1048576
 litellm,fireworks_ai,fireworks_ai/deepseek-v4-flash,0.14,0.28,0.028,1048576
 litellm,fireworks_ai,fireworks_ai/deepseek-v4-flash-0731,0.22,0.66,0.007,1048576
@@ -3177,6 +3179,7 @@ litellm,mistral,mistral/codestral-2508,0.3,0.9,0.03,128000
 litellm,mistral,mistral/codestral-latest,0.3,0.9,0.03,128000
 litellm,mistral,mistral/codestral-mamba-latest,0.25,0.25,0.025,256000
 litellm,mistral,mistral/deepseek-v4-1-flash-1017,0.3,1.2,0.007,1048576
+litellm,mistral,mistral/deepseek-v4-1-flash-1214,0.3,1.2,0.007,1048576
 litellm,mistral,mistral/devstral-latest,0.4,2,0.04,256000
 litellm,mistral,mistral/devstral-medium-latest,0.4,2,0.04,256000
 litellm,mistral,mistral/devstral-small-latest,0.1,0.3,0.01,256000
@@ -4602,7 +4605,7 @@ openrouter,aion-labs,aion-labs/aion-3.5,3,6,0.75,262144
 openrouter,aion-labs,aion-labs/aion-3.5-mini,0.7,1.4,0.18,262144
 openrouter,aion-labs,aion-labs/aion-rp-llama-3.1-8b,0.8,1.6,,32768
 openrouter,amazon,amazon/ergo-1.0,1,3,0.03,1048576
-openrouter,amazon,amazon/ergo-1.0:batch,0.438,1.33,0.015,1048576
+openrouter,amazon,amazon/ergo-1.0:batch,0.448,1.357,0.015,1048576
 openrouter,amazon,amazon/ergo-1.0:tee,0.85,2.65,0.028475,1048576
 openrouter,amazon,amazon/nova-2-lite-v1,0.33,2.75,,1000000
 openrouter,amazon,amazon/nova-lite-v1,0.06,0.24,,300000
@@ -4635,6 +4638,7 @@ openrouter,anthropic,anthropic/claude-opus-5,5,25,0.5,1000000
 openrouter,anthropic,anthropic/claude-opus-5.5,4,20,0.2,1000000
 openrouter,anthropic,anthropic/claude-opus-5.5:batch,2,10,0.1,1000000
 openrouter,anthropic,anthropic/claude-opus-5.6,4,20,0.2,1000000
+openrouter,anthropic,anthropic/claude-opus-5.6:batch,2,10,0.1,1000000
 openrouter,anthropic,anthropic/claude-opus-5:batch,2.5,12.5,0.25,1000000
 openrouter,anthropic,anthropic/claude-sonnet-4.5,3,15,0.3,1000000
 openrouter,anthropic,anthropic/claude-sonnet-4.6,3,15,0.3,1000000
@@ -4643,6 +4647,7 @@ openrouter,anthropic,anthropic/claude-sonnet-5,2,10,0.2,1000000
 openrouter,anthropic,anthropic/claude-sonnet-5.5,2,10,0.1,1000000
 openrouter,anthropic,anthropic/claude-sonnet-5.5:batch,1,5,0.05,1000000
 openrouter,anthropic,anthropic/claude-sonnet-5.6,2,10,0.1,1000000
+openrouter,anthropic,anthropic/claude-sonnet-5.6:batch,1,5,0.05,1000000
 openrouter,anthropic,anthropic/claude-sonnet-5:batch,1,5,0.1,1000000
 openrouter,baidu,baidu/ernie-5.5-flash-preview,0.28,1.13,0.028,1024000
 openrouter,baidu,baidu/ernie-light-dt-1.0-intl,1.13,3.94,0.113,1024000
@@ -4673,8 +4678,8 @@ openrouter,deepseek,deepseek/deepseek-v4.1-flash,0.13,0.59,0.002,1048576
 openrouter,deepseek,deepseek/deepseek-v4.1-flash-1017,0.098,0.294,0.00294,1048576
 openrouter,deepseek,deepseek/deepseek-v4.1-flash-1017:batch,0.035,0.149,0.0029,1048576
 openrouter,deepseek,deepseek/deepseek-v4.1-flash-1017:tee,0.3,1.2,0.006,1048576
-openrouter,deepseek,deepseek/deepseek-v4.1-flash-1214,0.034,0.46,0.009,1048576
-openrouter,deepseek,deepseek/deepseek-v4.1-flash-1214:batch,0.045,0.194,0.002,1048576
+openrouter,deepseek,deepseek/deepseek-v4.1-flash-1214,0.019,0.13,0.0006,1048576
+openrouter,deepseek,deepseek/deepseek-v4.1-flash-1214:batch,0.03,0.114,0.001,1048576
 openrouter,deepseek,deepseek/deepseek-v4.1-flash-1214:tee,0.55,1.4,0.077,1048576
 openrouter,deepseek,deepseek/deepseek-v4.1-flash:batch,0.05,0.15,0.004,1048576
 openrouter,elorian,elorian/glimpse,0.6,3,0.06,262144
@@ -4719,6 +4724,7 @@ openrouter,google,google/gemini-helium:batch,0.75,3.75,0.0375,1048576
 openrouter,google,google/gemini-nano-banana-2.1,1.5,7.5,,65536
 openrouter,google,google/gemini-nano-banana-2.1:batch,0.75,3.75,0.075,65536
 openrouter,google,google/gemini-nano-banana-3,1.5,7.5,,131072
+openrouter,google,google/gemini-nano-banana-3:batch,0.75,3.75,0.075,131072
 openrouter,google,google/gemini-omni-1.1-flash,1.5,9,,131072
 openrouter,google,google/gemini-omni-1.2-flash,1.5,9,,131072
 openrouter,google,google/gemma-2-27b-it,0.65,0.65,,8192
@@ -4736,7 +4742,6 @@ openrouter,google,google/lyria-3-pro-preview,0,0,,1048576
 openrouter,google,google/lyria-4,0,0,,1048576
 openrouter,gryphe,gryphe/mythomax-l2-13b,0.08,0.11,,4096
 openrouter,ibm-granite,ibm-granite/granite-4.2-8b,0.06,0.15,0.015,131072
-openrouter,inclusionai,inclusionai/ling-3.0-flash,0.021,0.063,0.0042,262144
 openrouter,inclusionai,inclusionai/ling-3.1-flash,0.075,0.225,0.015,1048576
 openrouter,inclusionai,inclusionai/ling-3.2-air,0.5,1,0.05,262144
 openrouter,inclusionai,inclusionai/ling-3.2-flash,0.3,0.9,0.06,262144
@@ -4797,7 +4802,7 @@ openrouter,moonshotai,moonshotai/kimi-k2.5,0.6,3,0.1,262144
 openrouter,moonshotai,moonshotai/kimi-k2.6,0.65,3.41,0.15,262144
 openrouter,moonshotai,moonshotai/kimi-k2.7-code,0.63,3.5,0.15,262144
 openrouter,moonshotai,moonshotai/kimi-k3,0.192,15.9,0.182,1048576
-openrouter,moonshotai,moonshotai/kimi-k3.1-pro,0.2298,8.991,0.17205,1048576
+openrouter,moonshotai,moonshotai/kimi-k3.1-pro,0.3,8,0.15,1048576
 openrouter,moonshotai,moonshotai/kimi-k3.1-pro:batch,0.372,5.583,0.1,1048576
 openrouter,moonshotai,moonshotai/kimi-k3.1-pro:tee,4,20,0.4,1048576
 openrouter,moonshotai,moonshotai/kimi-k3:batch,2.28,11.4,0.228,1048576
@@ -4807,8 +4812,6 @@ openrouter,morph,morph/morph-v3-large,0.9,1.9,,262144
 openrouter,morph,morph/morph-v3-large:batch,0.45,0.95,,262144
 openrouter,motif-technologies,motif-technologies/motif-3,0.3,1.2,0.06,262144
 openrouter,nex-agi,nex-agi/nex-ic,0.6,2.4,0.012,262144
-openrouter,nousresearch,nousresearch/hermes-4-405b,1,3,0.2,131072
-openrouter,nvidia,nvidia/nemotron-3-nano-30b-a3b,0.06,0.24,0.012,262144
 openrouter,nvidia,nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free,0,0,,256000
 openrouter,nvidia,nvidia/nemotron-3-super-120b-a12b,0.075,0.4,,262144
 openrouter,nvidia,nvidia/nemotron-3-ultra-550b-a55b,0.3,1.2,0.06,262144
@@ -4864,7 +4867,7 @@ openrouter,openai,openai/gpt-5.6-luna,0.2,1.2,0.02,1050000
 openrouter,openai,openai/gpt-5.6-luna-pro,0.2,1.2,0.02,1050000
 openrouter,openai,openai/gpt-5.6-luna-pro:batch,0.1,0.6,0.01,1050000
 openrouter,openai,openai/gpt-5.6-luna:batch,0.1,0.6,0.01,1050000
-openrouter,openai,openai/gpt-5.6-sol,5,30,0.5,1050000
+openrouter,openai,openai/gpt-5.6-sol,5.5,33,0.55,1050000
 openrouter,openai,openai/gpt-5.6-sol-pro,5,30,0.5,1050000
 openrouter,openai,openai/gpt-5.6-sol-pro:batch,2.5,15,0.25,1050000
 openrouter,openai,openai/gpt-5.6-sol:batch,2.5,15,0.25,1050000
@@ -4919,6 +4922,7 @@ openrouter,openrouter,openrouter/free,0,0,,200000
 openrouter,openrouter,openrouter/fusion,-1000000,-1000000,,1000000
 openrouter,openrouter,openrouter/pareto-code,-1000000,-1000000,,2000000
 openrouter,particle-ai,particle-ai/particle-1,0.07,0.5,0.03,1048576
+openrouter,particle-ai,particle-ai/particle-1:free,0,0,,1048576
 openrouter,perceptron,perceptron/perceptron-mk1,0.15,1.5,,32768
 openrouter,perceptron,perceptron/perceptron-mk1.5,0.15,1.5,,36864
 openrouter,perplexity,perplexity/sonar,1,1,,127072
@@ -4943,14 +4947,14 @@ openrouter,qwen,qwen/qwen3-coder,0.3,1,0.1,262144
 openrouter,qwen,qwen/qwen3-coder-30b-a3b-instruct,0.15,0.6,,262144
 openrouter,qwen,qwen/qwen3-coder-flash,0.195,0.975,0.039,1000000
 openrouter,qwen,qwen/qwen3-coder-next,0.12,0.8,0.07,262144
-openrouter,qwen,qwen/qwen3-next-80b-a3b-instruct,0.1,1.1,0.07,262144
+openrouter,qwen,qwen/qwen3-next-80b-a3b-instruct,0.09,1.1,,262144
 openrouter,qwen,qwen/qwen3-vl-235b-a22b-instruct,0.21,1.9,0.1,262144
 openrouter,qwen,qwen/qwen3-vl-30b-a3b-instruct,0.15,0.6,,262144
 openrouter,qwen,qwen/qwen3-vl-8b-instruct,0.25,0.75,0.12,262144
 openrouter,qwen,qwen/qwen3.5-122b-a10b,0.26,2.08,,262144
 openrouter,qwen,qwen/qwen3.5-27b,0.26,2.6,,262144
 openrouter,qwen,qwen/qwen3.5-27b:tee,0.225,1.88,0.05625,262144
-openrouter,qwen,qwen/qwen3.5-35b-a3b,0.065,0.75,0.0325,262144
+openrouter,qwen,qwen/qwen3.5-35b-a3b,0.15,1,0.05,262144
 openrouter,qwen,qwen/qwen3.5-397b-a17b,0.45,3,0.22,262144
 openrouter,qwen,qwen/qwen3.5-9b,0.085,0.125,0.0765,262144
 openrouter,qwen,qwen/qwen3.5-flash-02-23,0.065,0.26,,1000000
@@ -4993,7 +4997,6 @@ openrouter,sakana,sakana/sakana-namazu,1.9,6,0.3,262144
 openrouter,sao10k,sao10k/l3-lunaris-8b,0.04,0.05,,8192
 openrouter,scaledown,scaledown/extract,0.04,0,,1000000
 openrouter,scaledown,scaledown/summarize,0.04,0,,1000000
-openrouter,scaledown,scaledown/toolcall-fast:free,0,0,,100000
 openrouter,scaledown,scaledown/toolcall:free,0,0,,1000000
 openrouter,stepfun,stepfun/step-3.7-flash,0.2,1.15,0.04,256000
 openrouter,stepfun,stepfun/step-5,1,2.7,0.1,1048576
@@ -5007,7 +5010,7 @@ openrouter,thedrummer,thedrummer/cydonia-24b-v4.1,0.3,0.5,0.15,131072
 openrouter,thedrummer,thedrummer/skyfall-36b-v2,0.55,0.8,0.25,32768
 openrouter,thedrummer,thedrummer/unslopnemo-12b,0.4,0.4,,1024000
 openrouter,thinkingmachines,thinkingmachines/inkling,1.2,5,0.27,1048576
-openrouter,thinkingmachines,thinkingmachines/inkling-2-mini,0.02475,0.099,0.01176,1048576
+openrouter,thinkingmachines,thinkingmachines/inkling-2-mini,0.06,0.24,0.012,1048576
 openrouter,thinkingmachines,thinkingmachines/inkling-2-mini:tee,0.06,0.24,0.02838,262144
 openrouter,thinkingmachines,thinkingmachines/inkling-2-small,0.15,0.5,0.03,1048576
 openrouter,thinkingmachines,thinkingmachines/inkling-2-small:tee,0.3,1,0.03,524288
@@ -5042,7 +5045,7 @@ openrouter,z-ai,z-ai/glm-5.1,0.966,3.036,0.1794,204800
 openrouter,z-ai,z-ai/glm-5.1:tee,1.25,4,0.2,202752
 openrouter,z-ai,z-ai/glm-5.2,0.62,2.42,0.14,1048576
 openrouter,z-ai,z-ai/glm-5.3,0.0774,1.554,0.0765,1048576
-openrouter,z-ai,z-ai/glm-5.3-flash,0.11,0.6,0.02,1048576
+openrouter,z-ai,z-ai/glm-5.3-flash,0.075,0.25,0.015,1048576
 openrouter,z-ai,z-ai/glm-5.3-flash:batch,0.023,0.068,0.009,1048576
 openrouter,z-ai,z-ai/glm-5.3-flash:tee,0.08,0.5,0.012,1048576
 openrouter,z-ai,z-ai/glm-5.3-flashx,0.37,1.25,0.075,1048576
@@ -5057,7 +5060,7 @@ openrouter,~anthropic,~anthropic/claude-fable-latest,8,40,0.2,1000000
 openrouter,~anthropic,~anthropic/claude-haiku-latest,0.1,0.5,0.01,1000000
 openrouter,~anthropic,~anthropic/claude-opus-latest,4,20,0.2,1000000
 openrouter,~anthropic,~anthropic/claude-sonnet-latest,2,10,0.1,1000000
-openrouter,~deepseek,~deepseek/deepseek-flash-latest,0.034,0.46,0.009,1048576
+openrouter,~deepseek,~deepseek/deepseek-flash-latest,0.019,0.13,0.0006,1048576
 openrouter,~deepseek,~deepseek/deepseek-flash-latest:tee,0.55,1.4,0.077,1048576
 openrouter,~deepseek,~deepseek/deepseek-pro-latest,0.66,1.98,0.022,1048576
 openrouter,~deepseek,~deepseek/deepseek-v4-flash-latest,0.06,0.18,0.015,1048576
@@ -5068,7 +5071,7 @@ openrouter,~google,~google/gemini-neon-latest,3,15,0.15,1048576
 openrouter,~google,~google/gemini-pro-latest,4,20,0.2,1048576
 openrouter,~moonshotai,~moonshotai/kimi-latest,0.192,15.9,0.182,1048576
 openrouter,~moonshotai,~moonshotai/kimi-latest:tee,1.85,9.5,0.140045,1048576
-openrouter,~moonshotai,~moonshotai/kimi-pro-latest,0.2298,8.991,0.17205,1048576
+openrouter,~moonshotai,~moonshotai/kimi-pro-latest,0.3,8,0.15,1048576
 openrouter,~moonshotai,~moonshotai/kimi-pro-latest:tee,4,20,0.4,1048576
 openrouter,~openai,~openai/gpt-astra-latest,8,40,0.4,1050000
 openrouter,~openai,~openai/gpt-luna-latest,0.1,0.5,0.01,1050000
@@ -5078,7 +5081,7 @@ openrouter,~openai,~openai/gpt-terra-latest,1,5,0.05,1050000
 openrouter,~recursive,~recursive/flint-latest:free,0,0,,262144
 openrouter,~unbiased,~unbiased/pareto-latest,-1000000,-1000000,,262144
 openrouter,~x-ai,~x-ai/grok-latest,2,6,0.5,500000
-openrouter,~z-ai,~z-ai/glm-flash-latest,0.11,0.6,0.02,1048576
+openrouter,~z-ai,~z-ai/glm-flash-latest,0.075,0.25,0.015,1048576
 openrouter,~z-ai,~z-ai/glm-flash-latest:tee,0.08,0.5,0.012,1048576
 openrouter,~z-ai,~z-ai/glm-latest,1.4,4.4,0.26,1048576
 openrouter,~z-ai,~z-ai/glm-latest:free,0,0,,1048576
