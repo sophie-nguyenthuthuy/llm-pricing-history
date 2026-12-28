@@ -4282,7 +4282,7 @@ litellm,together_ai,together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1017-fast,0.6,2.
 litellm,together_ai,together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1017-spot,0.2,0.8,0.004,1048576
 litellm,together_ai,together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214,0.24,0.96,0.0048,1048576
 litellm,together_ai,together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214-fast,0.48,1.92,0.0096,1048576
-litellm,together_ai,together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214-spot,0.06,0.24,0.0012,1048576
+litellm,together_ai,together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214-spot,0.075,0.3,0.0015,1048576
 litellm,together_ai,together_ai/elorian-labs/glimpse-1.0,0.6,3,0.06,262144
 litellm,together_ai,together_ai/essentialai/rnj-1-instruct,0.15,0.15,,
 litellm,together_ai,together_ai/google/gemma-4-31B-it,0.39,0.97,,262144
@@ -4742,7 +4742,7 @@ openrouter,aion-labs,aion-labs/aion-3.5,3,6,0.75,262144
 openrouter,aion-labs,aion-labs/aion-3.5-mini,0.7,1.4,0.18,262144
 openrouter,aion-labs,aion-labs/aion-rp-llama-3.1-8b,0.8,1.6,,32768
 openrouter,amazon,amazon/ergo-1.0,1,3,0.03,1048576
-openrouter,amazon,amazon/ergo-1.0:batch,0.485,1.466,0.015,1048576
+openrouter,amazon,amazon/ergo-1.0:batch,0.5,1.337,0.015,1048576
 openrouter,amazon,amazon/ergo-1.0:tee,1.6,5.05,0.0544,1048576
 openrouter,amazon,amazon/nova-2-lite-v1,0.33,2.75,,1000000
 openrouter,amazon,amazon/nova-lite-v1,0.06,0.24,,300000
@@ -4792,7 +4792,7 @@ openrouter,bytedance,bytedance/ui-tars-1.5-7b,0.1,0.2,0.1,128000
 openrouter,bytedance-seed,bytedance-seed/seed-2-1-turbo,0.5,2.5,,262144
 openrouter,bytedance-seed,bytedance-seed/seed-2.0-lite,0.25,2,,262144
 openrouter,bytedance-seed,bytedance-seed/seed-2.0-mini,0.1,0.4,,262144
-openrouter,cognitivecomputations,cognitivecomputations/dolphin-mistral-24b-venice-edition,0.1,0.45,,128000
+openrouter,cognitivecomputations,cognitivecomputations/dolphin-mistral-24b-venice-edition,0.2,0.9,,128000
 openrouter,cohere,cohere/command-a,2.5,10,,256000
 openrouter,cohere,cohere/command-a-plus,0.3,1.5,0.15,192000
 openrouter,cohere,cohere/command-r-08-2024,0.15,0.6,,128000
@@ -4817,7 +4817,7 @@ openrouter,deepseek,deepseek/deepseek-v4.1-flash-1017,0.04,0.3,0.0111,1048576
 openrouter,deepseek,deepseek/deepseek-v4.1-flash-1017:batch,0.035,0.149,0.0029,1048576
 openrouter,deepseek,deepseek/deepseek-v4.1-flash-1017:tee,0.3,1.2,0.006,1048576
 openrouter,deepseek,deepseek/deepseek-v4.1-flash-1214,0.02,0.1,0.018,1048576
-openrouter,deepseek,deepseek/deepseek-v4.1-flash-1214:batch,0.02,0.119,0.001,1048576
+openrouter,deepseek,deepseek/deepseek-v4.1-flash-1214:batch,0.024,0.143,0.001,1048576
 openrouter,deepseek,deepseek/deepseek-v4.1-flash-1214:tee,0.21,1.1,0.0021,1048576
 openrouter,deepseek,deepseek/deepseek-v4.1-flash:batch,0.05,0.15,0.004,1048576
 openrouter,elorian,elorian/glimpse,0.6,3,0.06,262144
@@ -4869,10 +4869,10 @@ openrouter,google,google/gemma-2-27b-it,0.65,0.65,,8192
 openrouter,google,google/gemma-3-12b-it,0.05,0.15,,131072
 openrouter,google,google/gemma-3-27b-it,0.08,0.45,0.04,131072
 openrouter,google,google/gemma-3-4b-it,0.05,0.1,,131072
-openrouter,google,google/gemma-4-26b-a4b-it,0.05625,0.16875,0.028125,262144
+openrouter,google,google/gemma-4-26b-a4b-it,0.075,0.225,0.0375,262144
 openrouter,google,google/gemma-4-26b-a4b-it:free,0,0,,262144
 openrouter,google,google/gemma-4-26b-a4b-it:tee,0.032,0.117,0.00864,262144
-openrouter,google,google/gemma-4-31b-it,0.069,0.116,0.034,262144
+openrouter,google,google/gemma-4-31b-it,0.085,0.142,0.042,262144
 openrouter,google,google/gemma-4-31b-it:free,0,0,,262144
 openrouter,google,google/gemma-4-31b-it:tee,0.095,0.29,0.05605,262144
 openrouter,google,google/lyria-3-clip-preview,0,0,,1048576
@@ -4880,7 +4880,7 @@ openrouter,google,google/lyria-3-pro-preview,0,0,,1048576
 openrouter,google,google/lyria-4,0,0,,1048576
 openrouter,gryphe,gryphe/mythomax-l2-13b,0.08,0.11,,4096
 openrouter,ibm-granite,ibm-granite/granite-4.2-8b,0.06,0.15,0.015,131072
-openrouter,inclusionai,inclusionai/ling-3.1-flash,0.075,0.225,0.015,1048576
+openrouter,inclusionai,inclusionai/ling-3.1-flash,0.4,1.2,0.08,1048576
 openrouter,inclusionai,inclusionai/ling-3.2-air,0.5,1,0.05,262144
 openrouter,inclusionai,inclusionai/ling-3.2-flash,0.3,0.9,0.06,262144
 openrouter,inclusionai,inclusionai/lingsante-3.1-air-vl,0.12,0.36,0.024,131072
@@ -4956,7 +4956,7 @@ openrouter,nvidia,nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free,0,0,,256000
 openrouter,nvidia,nvidia/nemotron-3-super-120b-a12b,0.075,0.4,,262144
 openrouter,nvidia,nvidia/nemotron-3-ultra-550b-a55b,0.3,1.2,0.06,262144
 openrouter,nvidia,nvidia/nemotron-3-ultra-550b-a55b:free,0,0,,1000000
-openrouter,nvidia,nvidia/nemotron-3.5-lightning,0.025,0.1,0.005,262144
+openrouter,nvidia,nvidia/nemotron-3.5-lightning,0.05,0.16,0.01,262144
 openrouter,nvidia,nvidia/nemotron-3.5-lightning:free,0,0,,1000000
 openrouter,nvidia,nvidia/nemotron-3.5-super-vl,0.15,0.47,0.02,1048576
 openrouter,nvidia,nvidia/nemotron-3.5-super-vl:free,0,0,,1000000
@@ -5114,7 +5114,7 @@ openrouter,qwen,qwen/qwen3.7-max,1.475,4.425,0.295,1000000
 openrouter,qwen,qwen/qwen3.7-plus,0.32,1.28,0.064,1000000
 openrouter,qwen,qwen/qwen3.7-plus:batch,0.23,0.92,,262144
 openrouter,qwen,qwen/qwen3.8-2.4t-a95b,2,6,0.25,1000000
-openrouter,qwen,qwen/qwen3.8-27b,0.04,2.3,0.02,1024000
+openrouter,qwen,qwen/qwen3.8-27b,0.06,1.96,0.059,1024000
 openrouter,qwen,qwen/qwen3.8-27b:batch,0.16,2,0.04,262144
 openrouter,qwen,qwen/qwen3.8-27b:tee,0.04,1.25,0.01632,262144
 openrouter,qwen,qwen/qwen3.8-flash,0.15,0.47,0.016,1000000
